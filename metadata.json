@@ -1,0 +1,6 @@
+{
+  "name": "AERO-17 Strider 3D",
+  "description": "Interactive 3D bipedal aerospace walker viewer with articulated stride kinematics and studio PBR lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
